@@ -84,6 +84,14 @@
     "supportsWorkspace": true
   },
   {
+    "name": "Antigravity IDE",
+    "macPath": "/Applications/Antigravity IDE.app/Contents/Resources/app/bin/antigravity-ide",
+    "winPath": "",
+    "linuxPath": "",
+    "macOpenName": "antigravity-ide",
+    "supportsWorkspace": true
+  },
+  {
     "name": "CodeBuddy",
     "macPath": "/Applications/CodeBuddy.app/Contents/Resources/app/bin/code",
     "winPath": "",

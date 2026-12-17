@@ -12,7 +12,7 @@
 
 ## 🔍 Introduction
 
-EditorJumper is a JetBrains IDE plugin that allows you to seamlessly jump between JetBrains IDE and other popular code editors (such as VS Code, Cursor, Trae, Windsurf, Void, Kiro, Qoder, JoyCode, and Devin). It maintains your cursor position and editing context, greatly improving development efficiency in multi-editor environments.
+EditorJumper is a JetBrains IDE plugin that allows you to seamlessly jump between JetBrains IDE and other popular code editors (such as VS Code, Cursor, Trae, Windsurf, Void, Kiro, Qoder, Antigravity, Antigravity IDE, JoyCode, and Devin). It maintains your cursor position and editing context, greatly improving development efficiency in multi-editor environments.
 
 <div align="center">
   <img src="image/JumpAndBack.gif" alt="Jump and Back Demo" width="800"/>
@@ -23,7 +23,7 @@ EditorJumper is a JetBrains IDE plugin that allows you to seamlessly jump betwee
 ## 🌟 Features
 
 - 🚀 **Seamless Editor Switching**
-  - Quickly jump between JetBrains IDE and VS Code, Cursor, Trae, Windsurf, Void, Kiro, Qoder, JoyCode, Devin
+  - Quickly jump between JetBrains IDE and VS Code, Cursor, Trae, Windsurf, Void, Kiro, Qoder, Antigravity, Antigravity IDE, JoyCode, Devin
   - Automatically positions to the same cursor location (line and column)
   - Perfectly maintains editing context without interrupting workflow
   - Workspace file support - all editors now support workspace files (.code-workspace) for multi-root projects
